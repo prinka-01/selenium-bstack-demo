@@ -97,7 +97,7 @@ public class BaseTest {
     
     
     
- // ============================
+ /* ============================
     // Screenshot After Each Test
     // ============================
     @AfterMethod
@@ -123,7 +123,7 @@ public class BaseTest {
         testName = testName + "_" + timestamp;
 
         ScreenshotUtils.captureScreenshot(driver, testName);
-    }
+    }*/
 
     // ============================
     // Close Browser
